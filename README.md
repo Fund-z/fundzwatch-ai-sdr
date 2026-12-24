@@ -94,9 +94,7 @@ Added 2 high-priority companies to watchlist for ongoing monitoring.
 - **`outreach.py`** -- Email drafting with event-aware personalization
 
 The agent code is ~200 lines. The intelligence comes from Fundz's API:
-- **50M+ business events** tracked since 2017
 - **AI scoring engine** using Claude with your custom ICP
-- **Predictive models** with 82% accuracy on company behavior
 - **Real-time data** -- events indexed within minutes
 
 ## Customization
