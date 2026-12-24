@@ -1,4 +1,4 @@
-"""Configuration for the FundzWatch AI SDR agent."""
+"""Configuration for the Fundz AI SDR agent."""
 
 import os
 
@@ -6,10 +6,10 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-# FundzWatch
+# Fundz
 FUNDZWATCH_API_KEY = os.environ.get("FUNDZWATCH_API_KEY")
 if not FUNDZWATCH_API_KEY:
-    raise ValueError("Set FUNDZWATCH_API_KEY in .env (get free at https://fundzwatch.ai/onboarding)")
+    raise ValueError("Set FUNDZWATCH_API_KEY in .env (comes with paid Fundz plans: https://app.fundz.net/pricing)")
 
 # LLM
 ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY")

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""FundzWatch AI SDR Agent -- finds, scores, and drafts outreach for high-intent companies.
+"""Fundz AI SDR Agent -- finds, scores, and drafts outreach for high-intent companies.
 
 Usage:
     python agent.py
@@ -20,11 +20,11 @@ def run_standalone(query: str = None):
     """Run the agent in standalone mode (no CrewAI, direct API calls).
 
     This is the simplest way to use the agent -- no LLM needed beyond
-    what FundzWatch already provides via its AI scoring engine.
+    what Fundz already provides via its AI scoring engine.
     """
     fw = FundzWatch(api_key=config.FUNDZWATCH_API_KEY)
 
-    print("\nFundzWatch AI SDR Agent")
+    print("\nFundz AI SDR Agent")
     print("=" * 50)
 
     # Step 1: Get scored leads

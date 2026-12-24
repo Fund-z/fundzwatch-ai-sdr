@@ -1,6 +1,8 @@
-# FundzWatch AI SDR Agent
+# Fundz AI SDR Agent
 
-An open-source AI sales development agent powered by real-time business events from [FundzWatch.ai](https://fundzwatch.ai).
+An open-source AI sales development agent powered by real-time business events from [Fundz](https://www.fundz.net).
+
+> Formerly listed as FundzWatch. It is the same project, and the package name, class name and `FUNDZWATCH_API_KEY` variable have not changed, so existing installs keep working.
 
 This agent finds, scores, and drafts personalized outreach for companies experiencing buying signals -- funding rounds, leadership changes, acquisitions, and more.
 
@@ -13,9 +15,9 @@ This agent finds, scores, and drafts personalized outreach for companies experie
 
 ## Quick Start
 
-### 1. Get a Free FundzWatch API Key
+### 1. Get a Fundz API Key
 
-Sign up at [fundzwatch.ai/onboarding](https://fundzwatch.ai/onboarding) (no credit card required).
+API access comes with paid Fundz plans: see [fundz.net pricing](https://app.fundz.net/pricing).
 
 ### 2. Install
 
@@ -45,7 +47,7 @@ python agent.py "Find healthtech companies that just raised Series B and draft o
 ## How It Works
 
 ```
-Your ICP --> FundzWatch AI Scorer --> Scored Leads (daily)
+Your ICP --> Fundz AI Scorer -------> Scored Leads (daily)
                                           |
                                           v
                                     AI SDR Agent
@@ -58,7 +60,7 @@ Your ICP --> FundzWatch AI Scorer --> Scored Leads (daily)
                                    + Watchlist Updates
 ```
 
-The magic is in the data: FundzWatch scores companies daily using Claude AI against your specific ICP, analyzing real-time business events to determine buyer intent, buying stage, and the best outreach angle.
+The magic is in the data: Fundz scores companies daily using Claude AI against your specific ICP, analyzing real-time business events to determine buyer intent, buying stage, and the best outreach angle.
 
 ## Example Output
 
@@ -91,7 +93,7 @@ Added 2 high-priority companies to watchlist for ongoing monitoring.
 - **`config.py`** -- Configuration and environment setup
 - **`outreach.py`** -- Email drafting with event-aware personalization
 
-The agent code is ~200 lines. The intelligence comes from FundzWatch's API:
+The agent code is ~200 lines. The intelligence comes from Fundz's API:
 - **50M+ business events** tracked since 2017
 - **AI scoring engine** using Claude with your custom ICP
 - **Predictive models** with 82% accuracy on company behavior
@@ -131,12 +133,12 @@ The scored leads include all the data you need to push to your CRM:
 ## Requirements
 
 - Python 3.9+
-- FundzWatch API key (free tier works)
+- Fundz API key
 - Anthropic API key (for the agent's LLM)
 
-## Why FundzWatch?
+## Why Fundz?
 
-Most AI SDR tools scrape LinkedIn or use stale databases. FundzWatch provides:
+Most AI SDR tools scrape LinkedIn or use stale databases. Fundz provides:
 
 - **Real-time events** -- funding, acquisitions, hires, contracts as they happen
 - **AI scoring** -- not just events, but scored buyer intent against YOUR specific ICP
